@@ -1,0 +1,13 @@
+{
+  "bank_name": "string",
+  "card_name": "string",
+  "card_type": "Credit / Debit-Credit",
+  "monthly_fee_eur": "number",
+  "annual_percentage_rate_apr": "number",
+  "interest_free_period_days": "integer",
+  "credit_limit_max": "number",
+  "travel_insurance": "boolean",
+  "perks": ["array of strings"],
+  "source_url": "url",
+  "last_updated": "iso_date"
+}
